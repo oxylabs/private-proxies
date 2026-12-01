@@ -8,7 +8,7 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
-Free Trial Oxylabs [private proxies](https://oxylabs.io/products/private-proxies?utm_source=github&utm_medium=referral&utm_content=private-proxies&groupid=877) offer dedicated IP addresses for exclusive use, ensuring optimal privacy, security, and performance. Ideal for web scraping and data collection
+Oxylabs [private proxies](https://oxylabs.io/products/private-proxies?utm_source=github&utm_medium=referral&utm_content=private-proxies&groupid=877) offer dedicated IP addresses for exclusive use, ensuring optimal privacy, security, and performance. Ideal for web scraping and data collection
 
 
 ### What is a private proxy?
