@@ -76,4 +76,4 @@ Private proxies are also used to get pricing data (e.g., for MAP monitoring), bu
 
 ## Contacts
 Email - support@oxylabs.io
-Or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/)
+Or through live chat, accessible via [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=private-proxies&groupid=877)
