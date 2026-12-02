@@ -1,6 +1,6 @@
 # Private-proxies
 
-[![Private proxie banner](https://github.com/oxylabs/private-proxies/assets/103110131/8f809a87-2856-441f-ad17-f674395a0803)](https://oxylabs.io/products/private-proxies?utm_source=github&utm_medium=referral&utm_content=private-proxies&utm_campaign=banner&groupid=877)
+[![Private proxie banner](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/67-private-proxies.png)](https://oxylabs.io/products/private-proxies?utm_source=github&utm_medium=referral&utm_content=private-proxies&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=private-proxies&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=private-proxies&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
